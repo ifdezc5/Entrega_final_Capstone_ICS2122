@@ -15,11 +15,11 @@ Grupo 11 · P5 Flota carguera · ICS2122. Esta guía explica el caso base **como
 | **Fase 3 – Evaluación** | Calcula margen, ocupación, cumplimiento de demanda, frecuencias, utilización. | `kpis_caso_base.csv` |
 
 Archivos de código en `Caso_base/`:
-- `greedy_tere.py` — el algoritmo (flags al inicio).
+- `cb_base.py` — el algoritmo (flags al inicio).
 - `red.py` — red de rutas, tiempos en tierra (`tiempo_tierra`), tabla de regreso a base.
 - `verificar.py` — verificador independiente de factibilidad.
 
-## 2. Flags (arriba de `greedy_tere.py`)
+## 2. Flags (arriba de `cb_base.py`)
 
 ```python
 FRECUENCIAS_MINIMAS = True     # RF1–RF3
@@ -100,7 +100,7 @@ Estadística de conexiones en la corrida final:
 
 ```bash
 cd Caso_base
-python3 greedy_tere.py                    # usa los flags del archivo
+python3 cb_base.py                    # usa los flags del archivo
 python3 verificar.py --frecuencias --tat-adaptado   # verificación con las mismas reglas
 ```
 
