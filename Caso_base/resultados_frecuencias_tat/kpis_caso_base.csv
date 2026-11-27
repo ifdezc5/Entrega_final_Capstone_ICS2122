@@ -1,0 +1,28 @@
+Indicador,Resultado
+Margen neto semanal,USD 4.376.330
+↳ Ingreso,USD 16.440.244
+↳ Costo de manipulación,USD 448.020
+↳ Costo de vuelos (horas + tasas),USD 11.615.894
+"Demanda atendida (t, sobre total 13.376,8 t)","78,90 %"
+"↳ sobre demanda directa (13.067,1 t)","80,77 %"
+"↳ en USD, sobre ingreso potencial total","79,15 %"
+"↳ en USD, sobre ingreso potencial directo","82,17 %"
+↳ Toneladas transportadas,"10.553,8 t"
+↳ Demanda directa no atendida,"2.513,3 t"
+↳ Demanda sin vuelo directo (excluida),"309,7 t"
+Factor de ocupación (t / capacidad),"60,01 %"
+↳ ponderado por horas,"61,39 %"
+↳ solo vuelos con carga,"82,94 %"
+Vuelos totales,336
+Vuelos de reposicionamiento (0 t),93
+↳ en tramos sin demanda directa,26
+↳ tramo más repetido,MIA→BOG (49)
+Proporción de reposicionamiento (vuelos),"27,68 %"
+↳ en horas de vuelo,"26,10 %"
+"Cumplimiento de frecuencias (rutas, 25 de 25)","100,00 %"
+↳ vuelos cubiertos (99 de 99),"100,00 %"
+Utilización de flota (horas / 19 × 168),"42,46 %"
+↳ sobre horas disponibles (3.024 h),"44,82 %"
+↳ Aviones que vuelan,14 de 19
+Vuelos topados por tiempo en tierra lleno→lleno,13
+↳ toneladas no cargadas por ese tope,"69,0 t"
